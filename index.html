@@ -131,6 +131,8 @@
     .avatar svg { opacity: 0.35; }
     .avatar img { width: 100%; height: 100%; object-fit: cover; }
 
+    .header-text { flex: 1; min-width: 0; }
+
     .header-text h1 {
       font-family: var(--serif);
       font-size: 1.9rem;
@@ -168,7 +170,7 @@
 
     /* ── Sections ────────────────────────────────────── */
     section {
-      margin-bottom: 1.2rem;
+      scroll-margin-top: 4.5rem;
       padding-bottom: 2.5rem;
       border-bottom: 1px solid var(--rule);
     }
@@ -501,6 +503,70 @@
       <h2>Publications</h2>
 
       <h3 class="cv-subsection">Journal Articles</h3>
+
+      <h4 class="cv-subsection" style="margin-top:1rem;font-size:0.82rem;padding-left:1rem">
+        In Review
+      </h4>
+      <ul class="pub-list">
+
+        <li>
+          <div class="pub-title">
+            <a href="https://doi.org/10.5194/egusphere-2026-6971" target="_blank">Geometric
+            feedback on Antarctic ice shelf basal melting</a>
+          </div>
+          <div class="pub-authors">
+            Jing Jin, <strong>Tom Mitcham</strong>, Antony J. Payne, Robin S. Smith,
+            Paul R. Holland, Kaitlin Naughten &amp; Spencer Liddicoat
+          </div>
+          <div class="pub-venue"><em>EGUsphere</em> [preprint], <strong>2026</strong></div>
+          <div class="pub-links">
+            <a href="https://doi.org/10.5194/egusphere-2026-6971" target="_blank">DOI</a>
+            <button class="pub-abstract-btn" data-target="abs-jin2026">[Abstract]</button>
+            <button class="pub-bibtex-btn"  data-target="bib-jin2026">[BibTeX]</button>
+          </div>
+          <div class="pub-abstract" id="abs-jin2026">The Antarctic Ice Sheet (AIS) is one of
+            the major Earth system components and is crucial to the future evolution of global
+            sea level. The Antarctic ice shelves, the floating parts of AIS, have been observed
+            to be thinning, reducing their buttressing of the grounded ice. Here we use a
+            state-of-the-art ice sheet-Earth system coupled model, UKESM1.2, to investigate the
+            response of Antarctic ice shelf basal melting to climate warming and how the response
+            is affected by representing the two-way coupling between ice sheet and Earth system.
+            In an idealised warming scenario the basal melt rates for the large cold ice shelves
+            (Ross and Filchner-Ronne) exhibit a shift to a warm, high melt regime at different
+            times. In the simulation with two-way coupling the melt rates for both large ice
+            shelves peak and then decline on decadal timescales despite the continued warming in
+            the ice shelf cavities, whereas the basal melt increases monotonically in the static
+            ice sheet simulation. A geometric negative feedback between sub-ice shelf cavity
+            circulation and basal melt is captured in both the Ross and Filchner-Ronne cavities,
+            but only in the interactive ice sheet simulation, in which the thermal driving
+            decreases due to the higher freezing point, and friction velocity decreases due to
+            the weakened cavity circulation, as the ice shelf thins and flattens. By contrast,
+            the static ice geometry reinforces the positive feedback between buoyancy-driven
+            cavity circulation and ice shelf melting. Omitting the interactive ice sheet geometry
+            produces an overestimate of basal mass loss across every Antarctic sector, which
+            together result in an overestimate of total AIS basal mass loss by 72 % on centennial
+            timescales following the regime shift to high melt rates. Our work suggests that the
+            standalone ice sheet simulations, such as those used in the previous ISMIP
+            projections, may overestimate the future contribution of the AIS to sea level rise if
+            they neglect geometric negative feedback on Antarctic basal melt. Representing the
+            feedbacks between ice geometry and basal melt is essential for more accurate AIS
+            basal mass loss projections.
+          </div>
+          <div class="pub-bibtex" id="bib-jin2026">@article{egusphere-2026-6971,
+AUTHOR = {Jin, J. and Mitcham, T. and Payne, A. J. and Smith, R. S. and Holland, P. R. and Naughten, K. and Liddicoat, S.},
+TITLE = {Geometric feedback on Antarctic ice shelf basal melting},
+JOURNAL = {EGUsphere},
+YEAR = {2026},
+NOTE = {preprint},
+URL = {https://egusphere.copernicus.org/preprints/2026/egusphere-2026-6971/},
+DOI = {10.5194/egusphere-2026-6971}
+}</div>
+        </li>
+      </ul>
+
+      <h4 class="cv-subsection" style="margin-top:1.6rem;font-size:0.82rem;padding-left:1rem">
+        Peer Reviewed
+      </h4>
       <ul class="pub-list">
 
         <li>
